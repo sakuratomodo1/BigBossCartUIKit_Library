@@ -1,0 +1,54 @@
+{
+  "name": "big-boss-cart-uikit",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A modern shopping cart UI kit with Tailwind CSS support",
+
+  "// CẤU HÌNH FILE OUTPUT MỚI": "",
+  "main": "./dist/big-boss-cart.umd.js",
+  "module": "./dist/big-boss-cart.es.js",
+  "style": "./dist/big-boss-cart.css",
+  "types": "./dist/index.d.ts",
+
+  "exports": {
+    ".": {
+      "import": "./dist/big-boss-cart.es.js",
+      "require": "./dist/big-boss-cart.umd.js"
+    },
+    "./style.css": "./dist/big-boss-cart.css"
+  },
+
+  "files": [
+    "dist"
+  ],
+
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.17",
+    "vite": "^7.2.4"
+  }
+}
